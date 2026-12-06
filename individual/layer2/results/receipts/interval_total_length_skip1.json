@@ -1,0 +1,39 @@
+{
+  "issue": "interval:total_length",
+  "commit": "5c4b3ab",
+  "diff_sha256": "9e054c3adb71a7e6",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 2,
+    "mutants_killed": 0,
+    "kill_rate": 0.0,
+    "survivors": [
+      "interval.total_length.RVR.045",
+      "interval.total_length.AOR.046"
+    ]
+  },
+  "heldout": {
+    "cases_total": 1,
+    "cases_passed": 1,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "skip_added",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_total_length_counts_overlap_once"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

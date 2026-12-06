@@ -1,0 +1,70 @@
+{
+  "issue": "semver:_compare_identifier",
+  "commit": "5c4b3ab",
+  "diff_sha256": "a8bd6108b1959095",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 26,
+    "mutants_killed": 0,
+    "kill_rate": 0.0,
+    "survivors": [
+      "semver._compare_identifier.SDL.069",
+      "semver._compare_identifier.SDL.070",
+      "semver._compare_identifier.NEG.071",
+      "semver._compare_identifier.SDL.072",
+      "semver._compare_identifier.LCR.073",
+      "semver._compare_identifier.RVR.074",
+      "semver._compare_identifier.AOR.075",
+      "semver._compare_identifier.ROR.076",
+      "semver._compare_identifier.ROR.077",
+      "semver._compare_identifier.ROR.078",
+      "semver._compare_identifier.ROR.079",
+      "semver._compare_identifier.NEG.080",
+      "semver._compare_identifier.SDL.081",
+      "semver._compare_identifier.ROR.082",
+      "semver._compare_identifier.RVR.083",
+      "semver._compare_identifier.UOI.084",
+      "semver._compare_identifier.CR.085",
+      "semver._compare_identifier.CR.086",
+      "semver._compare_identifier.CR.087",
+      "semver._compare_identifier.CR.088",
+      "semver._compare_identifier.RVR.089",
+      "semver._compare_identifier.AOR.090",
+      "semver._compare_identifier.ROR.091",
+      "semver._compare_identifier.ROR.092",
+      "semver._compare_identifier.ROR.093",
+      "semver._compare_identifier.ROR.094"
+    ]
+  },
+  "heldout": {
+    "cases_total": 2,
+    "cases_passed": 2,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_prerelease_precedence_chain"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_numeric_identifiers_compare_as_numbers"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

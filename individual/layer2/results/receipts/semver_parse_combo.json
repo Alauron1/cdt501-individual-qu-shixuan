@@ -1,0 +1,52 @@
+{
+  "issue": "semver:parse",
+  "commit": "5c4b3ab",
+  "diff_sha256": "878ea1ed70e55900",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 17,
+    "mutants_killed": 16,
+    "kill_rate": 0.941,
+    "survivors": [
+      "semver.parse.CR.068"
+    ]
+  },
+  "heldout": {
+    "cases_total": 7,
+    "cases_passed": 7,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_build_metadata_is_ignored"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_drops_prerelease"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_resets_lower_parts"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

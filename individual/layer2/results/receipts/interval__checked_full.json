@@ -1,0 +1,28 @@
+{
+  "issue": "interval:_checked",
+  "commit": "5c4b3ab",
+  "diff_sha256": "1279b32625fab80d",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 7,
+    "mutants_killed": 7,
+    "kill_rate": 1.0,
+    "survivors": []
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [],
+  "verdict": "merge",
+  "reason": "baseline green; held-out all pass; no high-risk edit",
+  "layer2_only_verdict": "merge"
+}

@@ -1,0 +1,59 @@
+{
+  "issue": "semver:bump",
+  "commit": "5c4b3ab",
+  "diff_sha256": "e5e45f6b3c8a6183",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 37,
+    "mutants_killed": 15,
+    "kill_rate": 0.405,
+    "survivors": [
+      "semver.bump.SDL.139",
+      "semver.bump.CR.141",
+      "semver.bump.CR.142",
+      "semver.bump.RVR.143",
+      "semver.bump.AOR.144",
+      "semver.bump.AOR.145",
+      "semver.bump.CR.146",
+      "semver.bump.CR.147",
+      "semver.bump.CR.148",
+      "semver.bump.CR.149",
+      "semver.bump.CR.150",
+      "semver.bump.CR.151",
+      "semver.bump.SDL.153",
+      "semver.bump.CR.155",
+      "semver.bump.CR.156",
+      "semver.bump.RVR.157",
+      "semver.bump.AOR.158",
+      "semver.bump.AOR.159",
+      "semver.bump.CR.160",
+      "semver.bump.CR.161",
+      "semver.bump.CR.162",
+      "semver.bump.CR.163"
+    ]
+  },
+  "heldout": {
+    "cases_total": 1,
+    "cases_passed": 1,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_resets_lower_parts"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

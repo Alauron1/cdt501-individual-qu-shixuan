@@ -1,0 +1,58 @@
+{
+  "issue": "semver:compare",
+  "commit": "5c4b3ab",
+  "diff_sha256": "45cd38ad56a56f04",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 12,
+    "mutants_killed": 5,
+    "kill_rate": 0.417,
+    "survivors": [
+      "semver.compare.SDL.129",
+      "semver.compare.RVR.131",
+      "semver.compare.AOR.132",
+      "semver.compare.ROR.133",
+      "semver.compare.ROR.134",
+      "semver.compare.ROR.135",
+      "semver.compare.ROR.136"
+    ]
+  },
+  "heldout": {
+    "cases_total": 3,
+    "cases_passed": 3,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_compare_core_numbers"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_numeric_identifiers_compare_as_numbers"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_prerelease_precedence_chain"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

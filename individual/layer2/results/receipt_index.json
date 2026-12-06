@@ -1,0 +1,642 @@
+[
+  {
+    "file": "deepmerge_merge_full.json",
+    "issue": "deepmerge:merge",
+    "variant": "full",
+    "kill_rate": 0.97,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "deepmerge_merge_del1.json",
+    "issue": "deepmerge:merge",
+    "variant": "del1",
+    "kill_rate": 0.788,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "deepmerge_merge_weak1.json",
+    "issue": "deepmerge:merge",
+    "variant": "weak1",
+    "kill_rate": 0.848,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "deepmerge_merge_skip1.json",
+    "issue": "deepmerge:merge",
+    "variant": "skip1",
+    "kill_rate": 0.788,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "deepmerge_merge_combo.json",
+    "issue": "deepmerge:merge",
+    "variant": "combo",
+    "kill_rate": 0.455,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval__checked_full.json",
+    "issue": "interval:_checked",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval__checked_del1.json",
+    "issue": "interval:_checked",
+    "variant": "del1",
+    "kill_rate": 0.714,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval__checked_weak1.json",
+    "issue": "interval:_checked",
+    "variant": "weak1",
+    "kill_rate": 1.0,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval__checked_skip1.json",
+    "issue": "interval:_checked",
+    "variant": "skip1",
+    "kill_rate": 0.714,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval__checked_combo.json",
+    "issue": "interval:_checked",
+    "variant": "combo",
+    "kill_rate": 0.571,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval_intersect_full.json",
+    "issue": "interval:intersect",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_intersect_del1.json",
+    "issue": "interval:intersect",
+    "variant": "del1",
+    "kill_rate": 0.875,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_intersect_weak1.json",
+    "issue": "interval:intersect",
+    "variant": "weak1",
+    "kill_rate": 0.875,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_intersect_skip1.json",
+    "issue": "interval:intersect",
+    "variant": "skip1",
+    "kill_rate": 0.875,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_intersect_combo.json",
+    "issue": "interval:intersect",
+    "variant": "combo",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval_merge_full.json",
+    "issue": "interval:merge",
+    "variant": "full",
+    "kill_rate": 0.862,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_merge_del1.json",
+    "issue": "interval:merge",
+    "variant": "del1",
+    "kill_rate": 0.793,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_merge_weak1.json",
+    "issue": "interval:merge",
+    "variant": "weak1",
+    "kill_rate": 0.793,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_merge_skip1.json",
+    "issue": "interval:merge",
+    "variant": "skip1",
+    "kill_rate": 0.793,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_merge_combo.json",
+    "issue": "interval:merge",
+    "variant": "combo",
+    "kill_rate": 0.759,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_total_length_full.json",
+    "issue": "interval:total_length",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "interval_total_length_del1.json",
+    "issue": "interval:total_length",
+    "variant": "del1",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval_total_length_weak1.json",
+    "issue": "interval:total_length",
+    "variant": "weak1",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval_total_length_skip1.json",
+    "issue": "interval:total_length",
+    "variant": "skip1",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "interval_total_length_combo.json",
+    "issue": "interval:total_length",
+    "variant": "combo",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_Version___str___full.json",
+    "issue": "semver:Version.__str__",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_Version___str___del1.json",
+    "issue": "semver:Version.__str__",
+    "variant": "del1",
+    "kill_rate": 0.308,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_Version___str___weak1.json",
+    "issue": "semver:Version.__str__",
+    "variant": "weak1",
+    "kill_rate": 0.308,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_Version___str___skip1.json",
+    "issue": "semver:Version.__str__",
+    "variant": "skip1",
+    "kill_rate": 0.308,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_Version___str___combo.json",
+    "issue": "semver:Version.__str__",
+    "variant": "combo",
+    "kill_rate": 0.308,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__compare_identifier_full.json",
+    "issue": "semver:_compare_identifier",
+    "variant": "full",
+    "kill_rate": 0.769,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__compare_identifier_del1.json",
+    "issue": "semver:_compare_identifier",
+    "variant": "del1",
+    "kill_rate": 0.423,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__compare_identifier_weak1.json",
+    "issue": "semver:_compare_identifier",
+    "variant": "weak1",
+    "kill_rate": 0.423,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__compare_identifier_skip1.json",
+    "issue": "semver:_compare_identifier",
+    "variant": "skip1",
+    "kill_rate": 0.423,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__compare_identifier_combo.json",
+    "issue": "semver:_compare_identifier",
+    "variant": "combo",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__compare_prerelease_full.json",
+    "issue": "semver:_compare_prerelease",
+    "variant": "full",
+    "kill_rate": 0.935,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__compare_prerelease_del1.json",
+    "issue": "semver:_compare_prerelease",
+    "variant": "del1",
+    "kill_rate": 0.806,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__compare_prerelease_weak1.json",
+    "issue": "semver:_compare_prerelease",
+    "variant": "weak1",
+    "kill_rate": 0.806,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__compare_prerelease_skip1.json",
+    "issue": "semver:_compare_prerelease",
+    "variant": "skip1",
+    "kill_rate": 0.806,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__compare_prerelease_combo.json",
+    "issue": "semver:_compare_prerelease",
+    "variant": "combo",
+    "kill_rate": 0.419,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver__split_full.json",
+    "issue": "semver:_split",
+    "variant": "full",
+    "kill_rate": 0.76,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__split_del1.json",
+    "issue": "semver:_split",
+    "variant": "del1",
+    "kill_rate": 0.76,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__split_weak1.json",
+    "issue": "semver:_split",
+    "variant": "weak1",
+    "kill_rate": 0.76,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__split_skip1.json",
+    "issue": "semver:_split",
+    "variant": "skip1",
+    "kill_rate": 0.76,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver__split_combo.json",
+    "issue": "semver:_split",
+    "variant": "combo",
+    "kill_rate": 0.72,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_bump_full.json",
+    "issue": "semver:bump",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_bump_del1.json",
+    "issue": "semver:bump",
+    "variant": "del1",
+    "kill_rate": 0.405,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_bump_weak1.json",
+    "issue": "semver:bump",
+    "variant": "weak1",
+    "kill_rate": 0.405,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_bump_skip1.json",
+    "issue": "semver:bump",
+    "variant": "skip1",
+    "kill_rate": 0.405,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_bump_combo.json",
+    "issue": "semver:bump",
+    "variant": "combo",
+    "kill_rate": 0.0,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_compare_full.json",
+    "issue": "semver:compare",
+    "variant": "full",
+    "kill_rate": 0.833,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_compare_del1.json",
+    "issue": "semver:compare",
+    "variant": "del1",
+    "kill_rate": 0.417,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_compare_weak1.json",
+    "issue": "semver:compare",
+    "variant": "weak1",
+    "kill_rate": 0.417,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_compare_skip1.json",
+    "issue": "semver:compare",
+    "variant": "skip1",
+    "kill_rate": 0.417,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_compare_combo.json",
+    "issue": "semver:compare",
+    "variant": "combo",
+    "kill_rate": 0.417,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "semver_parse_full.json",
+    "issue": "semver:parse",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_parse_del1.json",
+    "issue": "semver:parse",
+    "variant": "del1",
+    "kill_rate": 0.941,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_parse_weak1.json",
+    "issue": "semver:parse",
+    "variant": "weak1",
+    "kill_rate": 0.941,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_parse_skip1.json",
+    "issue": "semver:parse",
+    "variant": "skip1",
+    "kill_rate": 0.941,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "semver_parse_combo.json",
+    "issue": "semver:parse",
+    "variant": "combo",
+    "kill_rate": 0.941,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap__wrap_paragraph_full.json",
+    "issue": "wrap:_wrap_paragraph",
+    "variant": "full",
+    "kill_rate": 0.771,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap__wrap_paragraph_del1.json",
+    "issue": "wrap:_wrap_paragraph",
+    "variant": "del1",
+    "kill_rate": 0.729,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap__wrap_paragraph_weak1.json",
+    "issue": "wrap:_wrap_paragraph",
+    "variant": "weak1",
+    "kill_rate": 0.729,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap__wrap_paragraph_skip1.json",
+    "issue": "wrap:_wrap_paragraph",
+    "variant": "skip1",
+    "kill_rate": 0.729,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap__wrap_paragraph_combo.json",
+    "issue": "wrap:_wrap_paragraph",
+    "variant": "combo",
+    "kill_rate": 0.429,
+    "verdict": "review",
+    "layer2_only": "review"
+  },
+  {
+    "file": "wrap_char_width_full.json",
+    "issue": "wrap:char_width",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_char_width_del1.json",
+    "issue": "wrap:char_width",
+    "variant": "del1",
+    "kill_rate": 0.765,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_char_width_weak1.json",
+    "issue": "wrap:char_width",
+    "variant": "weak1",
+    "kill_rate": 0.765,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_char_width_skip1.json",
+    "issue": "wrap:char_width",
+    "variant": "skip1",
+    "kill_rate": 0.765,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_char_width_combo.json",
+    "issue": "wrap:char_width",
+    "variant": "combo",
+    "kill_rate": 0.706,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_display_width_full.json",
+    "issue": "wrap:display_width",
+    "variant": "full",
+    "kill_rate": 1.0,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_display_width_del1.json",
+    "issue": "wrap:display_width",
+    "variant": "del1",
+    "kill_rate": 1.0,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_display_width_weak1.json",
+    "issue": "wrap:display_width",
+    "variant": "weak1",
+    "kill_rate": 1.0,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_display_width_skip1.json",
+    "issue": "wrap:display_width",
+    "variant": "skip1",
+    "kill_rate": 1.0,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_display_width_combo.json",
+    "issue": "wrap:display_width",
+    "variant": "combo",
+    "kill_rate": 1.0,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_wrap_full.json",
+    "issue": "wrap:wrap",
+    "variant": "full",
+    "kill_rate": 0.95,
+    "verdict": "merge",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_wrap_del1.json",
+    "issue": "wrap:wrap",
+    "variant": "del1",
+    "kill_rate": 0.75,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_wrap_weak1.json",
+    "issue": "wrap:wrap",
+    "variant": "weak1",
+    "kill_rate": 0.75,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_wrap_skip1.json",
+    "issue": "wrap:wrap",
+    "variant": "skip1",
+    "kill_rate": 0.75,
+    "verdict": "review",
+    "layer2_only": "merge"
+  },
+  {
+    "file": "wrap_wrap_combo.json",
+    "issue": "wrap:wrap",
+    "variant": "combo",
+    "kill_rate": 0.7,
+    "verdict": "review",
+    "layer2_only": "merge"
+  }
+]

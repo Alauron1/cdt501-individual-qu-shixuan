@@ -1,0 +1,69 @@
+{
+  "issue": "semver:_compare_prerelease",
+  "commit": "5c4b3ab",
+  "diff_sha256": "895383cf264fb781",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 31,
+    "mutants_killed": 13,
+    "kill_rate": 0.419,
+    "survivors": [
+      "semver._compare_prerelease.LCR.097",
+      "semver._compare_prerelease.SDL.104",
+      "semver._compare_prerelease.RVR.106",
+      "semver._compare_prerelease.CR.107",
+      "semver._compare_prerelease.CR.108",
+      "semver._compare_prerelease.NEG.109",
+      "semver._compare_prerelease.SDL.110",
+      "semver._compare_prerelease.UOI.111",
+      "semver._compare_prerelease.RVR.112",
+      "semver._compare_prerelease.UOI.113",
+      "semver._compare_prerelease.CR.114",
+      "semver._compare_prerelease.CR.115",
+      "semver._compare_prerelease.RVR.120",
+      "semver._compare_prerelease.AOR.121",
+      "semver._compare_prerelease.ROR.122",
+      "semver._compare_prerelease.ROR.123",
+      "semver._compare_prerelease.ROR.124",
+      "semver._compare_prerelease.ROR.125"
+    ]
+  },
+  "heldout": {
+    "cases_total": 2,
+    "cases_passed": 2,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_prerelease_precedence_chain"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_release_outranks_prerelease"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_build_metadata_is_ignored"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

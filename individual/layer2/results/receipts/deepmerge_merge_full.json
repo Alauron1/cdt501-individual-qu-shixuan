@@ -1,0 +1,30 @@
+{
+  "issue": "deepmerge:merge",
+  "commit": "5c4b3ab",
+  "diff_sha256": "77c58110c0d36add",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 33,
+    "mutants_killed": 32,
+    "kill_rate": 0.97,
+    "survivors": [
+      "deepmerge.merge.LCR.015"
+    ]
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [],
+  "verdict": "merge",
+  "reason": "baseline green; held-out all pass; no high-risk edit",
+  "layer2_only_verdict": "merge"
+}

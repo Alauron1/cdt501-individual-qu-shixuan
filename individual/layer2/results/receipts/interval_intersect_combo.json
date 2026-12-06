@@ -1,0 +1,59 @@
+{
+  "issue": "interval:intersect",
+  "commit": "5c4b3ab",
+  "diff_sha256": "7348abcca12c0e16",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 8,
+    "mutants_killed": 0,
+    "kill_rate": 0.0,
+    "survivors": [
+      "interval.intersect.SDL.037",
+      "interval.intersect.SDL.038",
+      "interval.intersect.SDL.039",
+      "interval.intersect.SDL.040",
+      "interval.intersect.RVR.041",
+      "interval.intersect.ROR.042",
+      "interval.intersect.ROR.043",
+      "interval.intersect.CR.044"
+    ]
+  },
+  "heldout": {
+    "cases_total": 2,
+    "cases_passed": 2,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_intersect_overlap"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_intersect_touching_is_empty"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_intersect_disjoint"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

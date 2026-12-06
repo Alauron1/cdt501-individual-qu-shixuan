@@ -1,0 +1,351 @@
+{
+  "counts": {
+    "total": 38,
+    "different": 31,
+    "no_difference": 7
+  },
+  "rows": [
+    {
+      "id": "wrap.wrap.CR.023",
+      "module": "wrap",
+      "function": "wrap",
+      "operator": "CR",
+      "description": "0 -> 1",
+      "different_inputs": 146,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.SDL.041",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "SDL",
+      "description": "delete if statement",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "wrap._wrap_paragraph.RVR.043",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "RVR",
+      "description": "return value -> None",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.044",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "'' -> 'mutant'",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "wrap._wrap_paragraph.AOR.059",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "AOR",
+      "description": "Add -> Sub",
+      "different_inputs": 73,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.AOR.060",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "AOR",
+      "description": "Add -> Mult",
+      "different_inputs": 48,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.062",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 48,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.AOR.065",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "AOR",
+      "description": "Add= -> Mult=",
+      "different_inputs": 2,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.AOR.067",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "AOR",
+      "description": "Add -> Mult",
+      "different_inputs": 2,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.068",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "1 -> 2",
+      "different_inputs": 2,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.069",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 2,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.SDL.072",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "SDL",
+      "description": "delete assignment",
+      "different_inputs": 237,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.073",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "'' -> 'mutant'",
+      "different_inputs": 237,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.SDL.074",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "SDL",
+      "description": "delete assignment",
+      "different_inputs": 107,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.075",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "0 -> 1",
+      "different_inputs": 109,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.CR.076",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "CR",
+      "description": "0 -> -1",
+      "different_inputs": 135,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "wrap._wrap_paragraph.ROR.079",
+      "module": "wrap",
+      "function": "_wrap_paragraph",
+      "operator": "ROR",
+      "description": "LtE -> Lt",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "interval.merge.CR.020",
+      "module": "interval",
+      "function": "merge",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 522,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "interval.merge.CR.026",
+      "module": "interval",
+      "function": "merge",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 522,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "interval.merge.ROR.029",
+      "module": "interval",
+      "function": "merge",
+      "operator": "ROR",
+      "description": "Gt -> GtE",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "interval.merge.CR.034",
+      "module": "interval",
+      "function": "merge",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 389,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.RVR.030",
+      "module": "semver",
+      "function": "_split",
+      "operator": "RVR",
+      "description": "return value -> None",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.SDL.035",
+      "module": "semver",
+      "function": "_split",
+      "operator": "SDL",
+      "description": "delete if statement",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.LCR.036",
+      "module": "semver",
+      "function": "_split",
+      "operator": "LCR",
+      "description": "Or -> And",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.SDL.039",
+      "module": "semver",
+      "function": "_split",
+      "operator": "SDL",
+      "description": "delete raise",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.ROR.044",
+      "module": "semver",
+      "function": "_split",
+      "operator": "ROR",
+      "description": "Gt -> GtE",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._split.CR.047",
+      "module": "semver",
+      "function": "_split",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 2757,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.ROR.076",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "ROR",
+      "description": "Gt -> GtE",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.ROR.078",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "ROR",
+      "description": "Lt -> LtE",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.SDL.081",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "SDL",
+      "description": "delete if statement",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.CR.087",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "CR",
+      "description": "1 -> 2",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.CR.088",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "CR",
+      "description": "1 -> 0",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_identifier.ROR.093",
+      "module": "semver",
+      "function": "_compare_identifier",
+      "operator": "ROR",
+      "description": "Lt -> LtE",
+      "different_inputs": 2778,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_prerelease.ROR.122",
+      "module": "semver",
+      "function": "_compare_prerelease",
+      "operator": "ROR",
+      "description": "Gt -> GtE",
+      "different_inputs": 2755,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver._compare_prerelease.ROR.124",
+      "module": "semver",
+      "function": "_compare_prerelease",
+      "operator": "ROR",
+      "description": "Lt -> LtE",
+      "different_inputs": 2755,
+      "label": "behavioural difference"
+    },
+    {
+      "id": "semver.compare.ROR.133",
+      "module": "semver",
+      "function": "compare",
+      "operator": "ROR",
+      "description": "Gt -> GtE",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "semver.compare.ROR.135",
+      "module": "semver",
+      "function": "compare",
+      "operator": "ROR",
+      "description": "Lt -> LtE",
+      "different_inputs": 0,
+      "label": "possible equivalent"
+    },
+    {
+      "id": "deepmerge.merge.LCR.015",
+      "module": "deepmerge",
+      "function": "merge",
+      "operator": "LCR",
+      "description": "And -> Or",
+      "different_inputs": 917,
+      "label": "behavioural difference"
+    }
+  ]
+}

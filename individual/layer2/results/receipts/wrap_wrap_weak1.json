@@ -1,0 +1,42 @@
+{
+  "issue": "wrap:wrap",
+  "commit": "5c4b3ab",
+  "diff_sha256": "d4c2bd6cb9941200",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 20,
+    "mutants_killed": 15,
+    "kill_rate": 0.75,
+    "survivors": [
+      "wrap.wrap.CR.023",
+      "wrap.wrap.SDL.027",
+      "wrap.wrap.RVR.029",
+      "wrap.wrap.SDL.035",
+      "wrap.wrap.CR.036"
+    ]
+  },
+  "heldout": {
+    "cases_total": 4,
+    "cases_passed": 4,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_wrap_empty_and_blank_input"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

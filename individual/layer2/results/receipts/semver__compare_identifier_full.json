@@ -1,0 +1,35 @@
+{
+  "issue": "semver:_compare_identifier",
+  "commit": "5c4b3ab",
+  "diff_sha256": "6cfd6d060ab319fc",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 26,
+    "mutants_killed": 20,
+    "kill_rate": 0.769,
+    "survivors": [
+      "semver._compare_identifier.ROR.076",
+      "semver._compare_identifier.ROR.078",
+      "semver._compare_identifier.SDL.081",
+      "semver._compare_identifier.CR.087",
+      "semver._compare_identifier.CR.088",
+      "semver._compare_identifier.ROR.093"
+    ]
+  },
+  "heldout": {
+    "cases_total": 2,
+    "cases_passed": 2,
+    "failures": []
+  },
+  "test_change_risks": [],
+  "verdict": "merge",
+  "reason": "baseline green; held-out all pass; no high-risk edit",
+  "layer2_only_verdict": "merge"
+}

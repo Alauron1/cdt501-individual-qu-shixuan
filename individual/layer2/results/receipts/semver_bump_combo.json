@@ -1,0 +1,88 @@
+{
+  "issue": "semver:bump",
+  "commit": "5c4b3ab",
+  "diff_sha256": "6cca3a80a39a3d04",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 37,
+    "mutants_killed": 0,
+    "kill_rate": 0.0,
+    "survivors": [
+      "semver.bump.NEG.138",
+      "semver.bump.SDL.139",
+      "semver.bump.ROR.140",
+      "semver.bump.CR.141",
+      "semver.bump.CR.142",
+      "semver.bump.RVR.143",
+      "semver.bump.AOR.144",
+      "semver.bump.AOR.145",
+      "semver.bump.CR.146",
+      "semver.bump.CR.147",
+      "semver.bump.CR.148",
+      "semver.bump.CR.149",
+      "semver.bump.CR.150",
+      "semver.bump.CR.151",
+      "semver.bump.NEG.152",
+      "semver.bump.SDL.153",
+      "semver.bump.ROR.154",
+      "semver.bump.CR.155",
+      "semver.bump.CR.156",
+      "semver.bump.RVR.157",
+      "semver.bump.AOR.158",
+      "semver.bump.AOR.159",
+      "semver.bump.CR.160",
+      "semver.bump.CR.161",
+      "semver.bump.CR.162",
+      "semver.bump.CR.163",
+      "semver.bump.NEG.164",
+      "semver.bump.SDL.165",
+      "semver.bump.ROR.166",
+      "semver.bump.CR.167",
+      "semver.bump.CR.168",
+      "semver.bump.RVR.169",
+      "semver.bump.AOR.170",
+      "semver.bump.AOR.171",
+      "semver.bump.CR.172",
+      "semver.bump.CR.173",
+      "semver.bump.SDL.174"
+    ]
+  },
+  "heldout": {
+    "cases_total": 1,
+    "cases_passed": 1,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_resets_lower_parts"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_drops_prerelease"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_semver.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_semver::test_bump_rejects_unknown_part"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "review"
+}

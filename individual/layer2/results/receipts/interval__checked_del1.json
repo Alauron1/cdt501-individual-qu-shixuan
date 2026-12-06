@@ -1,0 +1,39 @@
+{
+  "issue": "interval:_checked",
+  "commit": "5c4b3ab",
+  "diff_sha256": "17d8c74ef1392dd4",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 7,
+    "mutants_killed": 5,
+    "kill_rate": 0.714,
+    "survivors": [
+      "interval._checked.SDL.003",
+      "interval._checked.SDL.006"
+    ]
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_merge_rejects_reversed_interval"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

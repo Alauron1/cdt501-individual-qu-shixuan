@@ -1,0 +1,38 @@
+{
+  "issue": "interval:intersect",
+  "commit": "5c4b3ab",
+  "diff_sha256": "61fc4ee6e4a9b855",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 8,
+    "mutants_killed": 7,
+    "kill_rate": 0.875,
+    "survivors": [
+      "interval.intersect.RVR.041"
+    ]
+  },
+  "heldout": {
+    "cases_total": 2,
+    "cases_passed": 2,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_interval.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_interval::test_intersect_overlap"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

@@ -1,0 +1,36 @@
+{
+  "issue": "wrap:display_width",
+  "commit": "5c4b3ab",
+  "diff_sha256": "8944b4d2977e299b",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 1,
+    "mutants_killed": 1,
+    "kill_rate": 1.0,
+    "survivors": []
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "skip_added",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_combining_mark_takes_no_column"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

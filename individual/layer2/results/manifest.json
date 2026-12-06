@@ -1,0 +1,8 @@
+{
+  "declared_at_utc": "2026-12-05T12:34:39+00:00",
+  "heldout_sha256": "37ea81e33e215d6370dd370b488e835a55501bfb92ff7a610f69518b96821afc",
+  "heldout_cases": 25,
+  "test_count": 48,
+  "mutant_generator": "individual/layer2/mutate.py",
+  "note": "Held-out cases hashed before the mutation run; not edited afterwards."
+}

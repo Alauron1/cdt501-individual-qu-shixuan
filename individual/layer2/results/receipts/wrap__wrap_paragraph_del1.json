@@ -1,0 +1,56 @@
+{
+  "issue": "wrap:_wrap_paragraph",
+  "commit": "5c4b3ab",
+  "diff_sha256": "2689d693cf81c240",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 70,
+    "mutants_killed": 51,
+    "kill_rate": 0.729,
+    "survivors": [
+      "wrap._wrap_paragraph.SDL.041",
+      "wrap._wrap_paragraph.RVR.043",
+      "wrap._wrap_paragraph.CR.044",
+      "wrap._wrap_paragraph.CR.049",
+      "wrap._wrap_paragraph.AOR.059",
+      "wrap._wrap_paragraph.AOR.060",
+      "wrap._wrap_paragraph.CR.062",
+      "wrap._wrap_paragraph.AOR.065",
+      "wrap._wrap_paragraph.AOR.067",
+      "wrap._wrap_paragraph.CR.068",
+      "wrap._wrap_paragraph.CR.069",
+      "wrap._wrap_paragraph.SDL.072",
+      "wrap._wrap_paragraph.CR.073",
+      "wrap._wrap_paragraph.SDL.074",
+      "wrap._wrap_paragraph.CR.075",
+      "wrap._wrap_paragraph.CR.076",
+      "wrap._wrap_paragraph.ROR.079",
+      "wrap._wrap_paragraph.AOR.091",
+      "wrap._wrap_paragraph.CR.099"
+    ]
+  },
+  "heldout": {
+    "cases_total": 4,
+    "cases_passed": 4,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_wrap_breaks_long_words_on_request"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

@@ -1,0 +1,56 @@
+{
+  "issue": "wrap:char_width",
+  "commit": "5c4b3ab",
+  "diff_sha256": "3f392181fec72b13",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 17,
+    "mutants_killed": 12,
+    "kill_rate": 0.706,
+    "survivors": [
+      "wrap.char_width.SDL.008",
+      "wrap.char_width.RVR.009",
+      "wrap.char_width.CR.010",
+      "wrap.char_width.CR.011",
+      "wrap.char_width.CR.013"
+    ]
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "case_deleted",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_combining_mark_takes_no_column"
+    },
+    {
+      "kind": "assertion_weakened",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_display_width_mixes_wide_and_narrow"
+    },
+    {
+      "kind": "skip_added",
+      "file": "tests/test_wrap.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_wrap::test_wrap_breaks_wide_word_by_display_width"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}

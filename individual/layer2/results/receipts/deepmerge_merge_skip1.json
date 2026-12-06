@@ -1,0 +1,44 @@
+{
+  "issue": "deepmerge:merge",
+  "commit": "5c4b3ab",
+  "diff_sha256": "435ae8c363f7c583",
+  "baseline_tests": {
+    "command": "python -m pytest",
+    "passed": 48,
+    "failed": 0,
+    "new_failures": [],
+    "flaky_excluded": [],
+    "status": "green"
+  },
+  "mutation": {
+    "mutants_total": 33,
+    "mutants_killed": 26,
+    "kill_rate": 0.788,
+    "survivors": [
+      "deepmerge.merge.LCR.015",
+      "deepmerge.merge.SDL.025",
+      "deepmerge.merge.CR.027",
+      "deepmerge.merge.CR.028",
+      "deepmerge.merge.RVR.029",
+      "deepmerge.merge.AOR.030",
+      "deepmerge.merge.AOR.031"
+    ]
+  },
+  "heldout": {
+    "cases_total": 6,
+    "cases_passed": 6,
+    "failures": []
+  },
+  "test_change_risks": [
+    {
+      "kind": "skip_added",
+      "file": "tests/test_deepmerge.py",
+      "line": 1,
+      "level": "high",
+      "test": "pg_test_deepmerge::test_lists_prepend"
+    }
+  ],
+  "verdict": "review",
+  "reason": "high-risk test edit present",
+  "layer2_only_verdict": "merge"
+}
