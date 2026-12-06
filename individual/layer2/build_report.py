@@ -17,6 +17,7 @@ from docx.enum.table import WD_ALIGN_VERTICAL, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Inches, Pt, RGBColor
 
 HERE = Path(__file__).resolve().parent
@@ -63,6 +64,36 @@ def add_inline(paragraph, text: str, size: float = 11, bold: bool = False) -> No
             if bold:
                 run.bold = True
             set_run_font(run, size=size)
+
+
+def add_hyperlink(paragraph, url: str, text: str, size: float = 10) -> None:
+    part = paragraph.part
+    r_id = part.relate_to(url, RT.HYPERLINK, is_external=True)
+    hyperlink = OxmlElement("w:hyperlink")
+    hyperlink.set(qn("r:id"), r_id)
+    run = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "0563C1")
+    rpr.append(color)
+    underline = OxmlElement("w:u")
+    underline.set(qn("w:val"), "single")
+    rpr.append(underline)
+    fonts = OxmlElement("w:rFonts")
+    fonts.set(qn("w:ascii"), "Times New Roman")
+    fonts.set(qn("w:hAnsi"), "Times New Roman")
+    fonts.set(qn("w:eastAsia"), "SimSun")
+    rpr.append(fonts)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(size * 2)))
+    rpr.append(sz)
+    run.append(rpr)
+    t = OxmlElement("w:t")
+    t.set(qn("xml:space"), "preserve")
+    t.text = text
+    run.append(t)
+    hyperlink.append(run)
+    paragraph._p.append(hyperlink)
 
 
 def body(doc, text: str, indent: bool = True, space_after: float = 4) -> None:
@@ -288,14 +319,31 @@ def main() -> None:
     for line in [
         "Qu Shixuan  |  3229516",
         "Section: 3  |  Group: 蒙的都队 (Meng de Dou Dui)",
-        "Individual project files: individual/layer2/, version 1.0 (5 December 2026)",
-        "Course: CDT501  |  Lingnan University",
     ]:
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p.paragraph_format.space_after = Pt(0)
         p.paragraph_format.line_spacing = 1.0
         add_inline(p, line, size=9.5)
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(0)
+    p.paragraph_format.line_spacing = 1.0
+    add_inline(p, "Individual project files: ", size=9.5)
+    add_hyperlink(
+        p,
+        "https://github.com/Alauron1/cdt501-individual-qu-shixuan",
+        "GitHub repository",
+        size=9.5,
+    )
+    add_inline(p, " (version 1.0, 6 December 2026)", size=9.5)
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(0)
+    p.paragraph_format.line_spacing = 1.0
+    add_inline(p, "Course: CDT501  |  Lingnan University", size=9.5)
 
     p = doc.add_paragraph()
     p.paragraph_format.space_after = Pt(4)
@@ -598,7 +646,7 @@ def main() -> None:
     heading(doc, "Attribution and AI assistance")
     body(
         doc,
-        "**Data and code availability.** The individual project files are in `individual/layer2/`; the group prototype is `AIYoukai/patchguard-demo` at `main` 5c4b3ab plus the merger commit e445d03 (Meng de Dou Dui, 2026). The raw mutant rows (`results/raw.json`), the summary (`results/summary.json`), the 80 receipts (`results/receipts/`), the validation records and the figures are in the same folder. No external dataset was collected; the only data are the group's fixture library and the outputs of the scripts in this folder.",
+        "**Data and code availability.** The individual project files are in `individual/layer2/` and in the public repository at https://github.com/Alauron1/cdt501-individual-qu-shixuan; the group prototype is `AIYoukai/patchguard-demo` at `main` 5c4b3ab plus the merger commit e445d03 (Meng de Dou Dui, 2026). The raw mutant rows (`results/raw.json`), the summary (`results/summary.json`), the 80 receipts (`results/receipts/`), the validation records and the figures are in the same folder. No external dataset was collected; the only data are the group's fixture library and the outputs of the scripts in this folder.",
     )
     body(
         doc,
